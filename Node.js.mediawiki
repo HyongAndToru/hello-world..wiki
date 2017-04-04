@@ -1,11 +1,8 @@
 *Node npm init
 
-npm initとは「このディレクトリ下は 我々npmが 管理下に置く！」宣言です。
-
-Step１まず、プロジェクトディレクトリに移動して
-
-Step２　npm initを実行
-
+npm initとは「このディレクトリ下は 我々npmが 管理下に置く！」宣言です。<br/>
+Step１まず、プロジェクトディレクトリに移動して<br/>
+Step２　npm initを実行<br/>
 ディレクトリ直下にpackage.jsonが作成される。
 {
  "name": "hello",
