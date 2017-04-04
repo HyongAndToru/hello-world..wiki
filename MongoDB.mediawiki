@@ -1,0 +1,5 @@
+[[Node.js]]/[[MongoDB]]
+npmじゃないよ。
+Step1 http://www.mongodb.org/downloads
+　ダウンロードしてファイルを解凍したら、bin以下にパスを通しておくことをお勧めする。
+DESCRIPTION　MongoDBのコマンドを試してみるだけの場合は、http://www.mongodb.org/　の「TRY IT OUT」
