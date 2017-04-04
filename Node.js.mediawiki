@@ -1,0 +1,21 @@
+*Nodeに関して
+なにはともあれ npm init
+
+npm initとは「このディレクトリ下は 我々npmが 管理下に置く！」宣言です。
+
+まず、プロジェクトのためのディレクトリを作成したら、
+作成したディレクトリに移動してからnpm initを実行しましょう。
+いろいろ英語で聞かれますが、とりあえず全部エンターキーを押しても問題ありません。
+終了すると、ディレクトリ直下にpackage.jsonが作成されます。
+
+中身は大体こんな感じです。
+
+{
+ "name": "hello",
+ "version": "1.0.0",
+ "description": "",
+ "main": "index.js",
+ "scripts": { "test": "echo "Error: no test speciﬁed" && exit 1" },
+ "author": "",
+ "license": "ISC" 
+}
