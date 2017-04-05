@@ -1,0 +1,6 @@
+*curl [オプション] [URL...]
+HTTPやFTPを使って、ファイルをダウンロードしたりアップロードしたりする。
+index.htmlをダウンロードする。
+```````$ curl -O http://www.example.com/index.html```````
+```````data001.txt～data100.txtまでの連番ファイルをダウンロードする。```````
+```````$ curl -O ftp://ftp.example.com/data[001-100].txt```````
