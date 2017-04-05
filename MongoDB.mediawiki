@@ -1,5 +1,8 @@
-[[Node.js]]/[[MongoDB]]
+*[[Node.js]]/[[MongoDB]]
 npmじゃないよ。
-Step1 http://www.mongodb.org/downloads
-　ダウンロードしてファイルを解凍したら、bin以下にパスを通しておくことをお勧めする。
-DESCRIPTION　MongoDBのコマンドを試してみるだけの場合は、http://www.mongodb.org/　の「TRY IT OUT」
+*Step1 http://www.mongodb.org/downloads
+
+mongodの起動
+　binフォルダの中の「mongod」がサーバの役割
+http://docs.mongodb.org/manual/reference/javascript/
+mongodb [[mongodb-findOne()]]や[[mongodb-update()]]、[[mongodb-remove()]]
